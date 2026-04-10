@@ -30,7 +30,7 @@ Phone number must be South African, must start with "+27", and must not be longe
 ## LogIN Feature 
 This is where the Program allows the user to enter their information.
 
-##MainApp Class
+## MainApp Class
 The Program interacts with the user. 
 
 ---
